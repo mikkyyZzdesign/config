@@ -1,5 +1,4 @@
 {
   "domain": "http://panel.hostkita.xyz",
-  "port": "20023",
-  "status": "online"
-}
+  "port": 20023
+} 
